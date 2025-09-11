@@ -24,7 +24,7 @@
             <FinancialAnalysis />
           </v-col>
           <v-col cols="12">
-            <!-- <Action /> -->
+            <Action />
           </v-col>
           <v-col cols="12">
             <ComplaintAnalysis />
@@ -41,10 +41,10 @@ meta:
 </route>
 
 <script setup>
-  // import Action from '@/components/admin/action.vue'
-  import Activity from '@/components/admin/activity.vue'
-  import ComplaintAnalysis from '@/components/admin/complaint-analysis.vue'
-  import FinancialAnalysis from '@/components/admin/financial-analysis.vue'
-  import Greeting from '@/components/admin/greeting.vue'
-  import Summary from '@/components/admin/summary.vue'
+  import Action from '@/components/admin/dashboard/action.vue'
+  import Activity from '@/components/admin/dashboard/activity.vue'
+  import ComplaintAnalysis from '@/components/admin/dashboard/complaint-analysis.vue'
+  import FinancialAnalysis from '@/components/admin/dashboard/financial-analysis.vue'
+  import Greeting from '@/components/admin/dashboard/greeting.vue'
+  import Summary from '@/components/admin/dashboard/summary.vue'
 </script>
