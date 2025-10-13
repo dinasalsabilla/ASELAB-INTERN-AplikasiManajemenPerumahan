@@ -35,11 +35,6 @@
   </v-container>
 </template>
 
-<route lang="yaml">
-meta:
-  layout: admin
-</route>
-
 <script setup>
   import Action from '@/components/admin/dashboard/action.vue'
   import Activity from '@/components/admin/dashboard/activity.vue'
@@ -48,3 +43,8 @@ meta:
   import Greeting from '@/components/admin/dashboard/greeting.vue'
   import Summary from '@/components/admin/dashboard/summary.vue'
 </script>
+
+<route lang="yaml">
+meta:
+  layout: admin
+</route>

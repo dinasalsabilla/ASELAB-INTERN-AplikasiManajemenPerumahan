@@ -2,7 +2,7 @@
   <v-container fluid>
     <v-row>
       <v-col cols="12">
-        <h2 class="text-h5 font-weight-bold mb-6">Manajemen Pembayaran & Tagihan</h2>
+        <FeatureTitle title="Pembayaran" />
       </v-col>
 
       <v-col cols="12">

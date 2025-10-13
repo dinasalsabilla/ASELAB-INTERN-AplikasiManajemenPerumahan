@@ -9,6 +9,6 @@
 </template>
 
 <script setup>
-  import Header from '@/components/admin/header.vue'
   import Sidebar from '@/components/admin/sidebar.vue'
+  import Header from '@/components/header.vue'
 </script>

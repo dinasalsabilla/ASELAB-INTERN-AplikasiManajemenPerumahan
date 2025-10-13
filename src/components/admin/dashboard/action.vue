@@ -1,17 +1,6 @@
 <template>
   <v-container class="pa-0 d-flex justify-center">
     <div class="wrapper">
-      <!-- Tombol kecil di pojok kanan atas -->
-      <v-btn
-        class="path-btn"
-        icon
-        size="small"
-        variant="outlined"
-      >
-        <v-icon>mdi-square-edit-outline</v-icon>
-      </v-btn>
-
-      <!-- 3 tombol utama -->
       <div class="action-group">
         <v-btn
           class="action-btn"

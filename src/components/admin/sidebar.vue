@@ -1,15 +1,20 @@
 <template>
   <v-navigation-drawer
     v-model="drawer"
+    color="teal-darken-1"
     permanent
     :rail="rail"
     @click="rail = false"
   >
     <v-list>
-      <v-list-item
-        prepend-icon="mdi-home-roof"
-        title="MyNeighbour"
-      >
+      <v-list-item title="MyNeighbour">
+        <template #title>
+          <v-img
+            v-if="!rail"
+            src="/sidebar.png"
+          />
+        </template>
+
         <template #append>
           <v-btn
             icon="mdi-close"
@@ -20,46 +25,46 @@
       </v-list-item>
     </v-list>
 
-    <v-list density="compact" nav>
+    <v-list density="default" nav>
       <v-list-item
         prepend-icon="mdi-home-outline"
         title="Halaman Utama"
-        value="halamanutama"
+        to="/admin/dashboard"
       />
       <v-list-item
         prepend-icon="mdi-account-multiple-outline"
         title="Data Penghuni"
-        value="datapenghuni"
+        to="/admin/data-penghuni"
       />
       <v-list-item
         prepend-icon="mdi-home-group"
         title="Data Unit"
-        value="dataunit"
+        to="/admin/data-unit"
       />
       <v-list-item
         prepend-icon="mdi-wallet-outline"
         title="Pembayaran"
-        value="pembayaran"
+        to="/admin/pembayaran"
       />
       <v-list-item
         prepend-icon="mdi-wrench-outline"
         title="Keluhan"
-        value="keluhan"
+        to="/admin/keluhan"
       />
       <v-list-item
         prepend-icon="mdi-forum-outline"
         title="Pengumuman"
-        value="pengumuman"
+        to="/admin/pengumuman"
       />
       <v-list-item
         prepend-icon="mdi-headphones"
-        title="Kontak & CS"
-        value="kontakcs"
+        title="Kontak"
+        to="/admin/kontak"
       />
       <v-list-item
         prepend-icon="mdi-shield-lock-outline"
         title="Keamanan"
-        value="keamanan"
+        to="/admin/keamanan"
       />
     </v-list>
   </v-navigation-drawer>

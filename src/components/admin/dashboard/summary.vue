@@ -38,7 +38,7 @@
 
 <style scoped>
 .gradient-background {
-  background: linear-gradient(to top right, white, grey, white);
+  background: linear-gradient(to top right, white, teal, white);
 }
 
 .v-card {

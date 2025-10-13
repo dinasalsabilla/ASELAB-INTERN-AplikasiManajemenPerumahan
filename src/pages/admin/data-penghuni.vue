@@ -2,7 +2,7 @@
   <v-container fluid>
     <v-row>
       <v-col cols="12">
-        <h1 class="text-h5 font-weight-bold">Data Penghuni</h1>
+        <FeatureTitle title="Data Penghuni" />
       </v-col>
 
       <v-col cols="12">

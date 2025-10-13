@@ -1,5 +1,5 @@
 <template>
-  <v-card class="rounded-lg" :elevation="2">
+  <v-card class="gradient-background rounded-lg" :elevation="2">
     <v-card-title class="font-weight-bold">Keuangan & Analisis</v-card-title>
     <v-card-text>
       <v-row>
@@ -19,9 +19,12 @@
           <div class="text-green text-caption">+2.3% dari bulan lalu</div>
         </v-col>
       </v-row>
-      <div class="mt-4" style="height: 200px; background-color: #f0f0f0; display: flex; align-items: center; justify-content: center;">
-        <span class="text-grey">Chart Component Goes Here</span>
-      </div>
     </v-card-text>
   </v-card>
 </template>
+
+<style scoped>
+.gradient-background {
+  background: linear-gradient(to bottom , teal, white);
+}
+</style>

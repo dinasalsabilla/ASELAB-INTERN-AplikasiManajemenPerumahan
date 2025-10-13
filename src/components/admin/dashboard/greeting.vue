@@ -28,7 +28,7 @@
 
   const props = defineProps({
     userName: {
-      default: 'Penghuni',
+      default: 'Budi',
       required: true,
       type: String,
     },

@@ -2,5 +2,5 @@
   import { useRouter } from 'vue-router'
 
   const router = useRouter()
-  router.replace('/admin')
+  router.replace('/auth/role')
 </script>
